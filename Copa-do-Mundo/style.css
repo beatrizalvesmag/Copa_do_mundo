@@ -1,0 +1,106 @@
+:root {
+    --magenta-primario: hsl(300, 69%, 71%);
+    --branco: #000000;
+    
+    /* Fontes */
+    --fonte-body: 'Open Sans', sans-serif;
+    --fonte-titulo: 'Poppins', sans-serif;
+}
+
+* {
+    margin: 30px 60px;
+    padding: 15px;
+    box-sizing: border-box;
+    
+}
+
+body {
+    background-color: var(--roxo-primario);
+    /* Imagem de fundo conforme o design */
+    background-image: url('./assets/copa_do_mundo.jpg');
+    background-size: 1899px 1270px;
+    background-position: center;
+    
+    color: var(--branco);
+    font-family: var(--fonte-body);
+    min-height: 100vh;
+    padding: 30px 30px;
+    
+    display: flex;
+    flex-direction: column;
+}
+header {
+    margin-bottom: 40px;
+
+} .container {
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    gap: 60px;
+    max-width: 1200px;
+    margin: auto; /* Centraliza verticalmente no espaço disponível */
+    flex: 1;
+}
+
+
+h1{
+    font-family: 'Eavm', sans-serif;
+    font-weight: 800;
+    font-size: 3.0rem;
+    line-height: 1.5;
+    margin-bottom: 10px;
+    text-align:center;
+    color: rgb(0, 0, 0);
+
+}p, a {
+    font-family: 'Eavm', sans-serif;
+    font-size: 1.1rem;
+    line-height: 1.6;
+    margin-bottom: 30px;
+    color: #000000;
+}
+
+table, th, td, tr{
+
+    font-family: 'Eavm', sans-serif;
+    color: #000000;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border: none;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+    
+}
+.botao {
+    appearance: button;
+    text-decoration: none;
+    color: #000000;
+    padding: 1px 4px;
+    border-radius: 10px;
+    display: inline-block;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+  }
+
+button{
+    appearance: button;
+    text-decoration: none;
+    color: #000000;
+    padding: 1px 4px;
+    border-radius: 10px;
+    display: inline-block;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+}
+p{
+    font-family: 'Eavm', sans-serif;
+    color: #000000;
+    backdrop-filter: blur(10px); 
+    -webkit-backdrop-filter: blur(10px);
+    border-radius: 15px;
+    border: 2px solid rgba(255, 255, 255, 0.4);
+    border: none;
+    box-shadow: 0 4px 30px rgba(0, 0, 0, 0.15);
+}
+
