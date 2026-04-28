@@ -1,5 +1,8 @@
 <?php
-require_once './Controllers/SelecaoController.php';
+require_once __DIR__ . '/src/Controllers/SelecaoController.php';
+
+use App\Controllers\SelecaoController;
+
 
 $app = new SelecaoController();
 
@@ -17,7 +20,7 @@ if($_SERVER['REQUEST_METHOD'] === 'POST') {
     
     switch ($action) {
         case 'novo';
-        require_once './Views/create.php'; //mostrar formulário
+        require_once __DIR__ . '/Views/create.php'; 
         break;
 
         case 'editar':
